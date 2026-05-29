@@ -80,11 +80,11 @@ export default function FeaturedCampaigns() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <p className="font-accent font-semibold text-hope-500 uppercase tracking-widest text-sm mb-3">
-            Campañas activas
+          <p className="eyebrow text-hope-500 mb-3">
+            Historias que necesitan tu apoyo hoy
           </p>
-          <h2 className="font-display font-bold text-stone-800 mb-4" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
-            Familias que necesitan tu apoyo hoy
+          <h2 className="heading-display text-stone-800 mb-4" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
+            Detrás de cada número, hay una persona real
           </h2>
           <p className="text-stone-500 text-lg max-w-xl mx-auto">
             Cada campaña ha pasado por nuestro protocolo de verificación médica
@@ -119,7 +119,7 @@ export default function FeaturedCampaigns() {
                   </Badge>
                 </div>
                 <div className="absolute bottom-3 left-3">
-                  <p className="text-white font-display font-bold text-xl">
+                  <p className="text-white font-display italic text-xl leading-tight">
                     {c.name}, {c.age} años
                   </p>
                 </div>
@@ -189,7 +189,7 @@ export default function FeaturedCampaigns() {
           className="text-center mt-10"
         >
           <a href="#" className="font-accent font-semibold text-hope-600 hover:text-hope-700 text-base underline underline-offset-4 transition-colors">
-            Ver todas las campañas activas →
+            Conocer todas las historias →
           </a>
         </motion.div>
       </div>

@@ -16,7 +16,7 @@ const trustItems = [
 
 export default function Hero() {
   return (
-    <section className="min-h-screen bg-gradient-to-br from-[#FFF5F0] via-white to-trust-50 flex items-center pt-20">
+    <section className="min-h-screen bg-gradient-to-br from-[#FEF3EE] via-[#FAFAF7] to-[#F0FDFA] flex items-center pt-24">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-24 w-full">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
 
@@ -39,12 +39,16 @@ export default function Hero() {
               custom={0.15}
               initial="hidden"
               animate="visible"
-              className="font-display font-bold text-stone-800 leading-tight text-balance mb-6"
-              style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)' }}
+              className="heading-display text-stone-800 text-balance mb-6"
+              style={{ fontSize: 'clamp(2.4rem, 5vw, 3.75rem)' }}
             >
-              Cada familia merece una{' '}
-              <span className="text-hope-500 italic">oportunidad</span>{' '}
-              de luchar.
+              Hay madres que han caminado{' '}
+              <span className="text-hope-500">cientos de kilómetros.</span>
+              <br className="hidden sm:block" />
+              <span className="italic text-stone-700" style={{ fontSize: 'clamp(2rem, 4.2vw, 3.2rem)' }}>
+                Nosotros existimos para que ninguna{' '}
+                tenga que hacerlo sola.
+              </span>
             </motion.h1>
 
             <motion.p
@@ -54,8 +58,10 @@ export default function Hero() {
               animate="visible"
               className="text-lg text-stone-600 leading-relaxed mb-8 max-w-lg"
             >
-              Financiamos tratamientos para enfermedades poco frecuentes. Con transparencia total,
-              validación médica independiente y una comunidad que acompaña en cada paso.
+              Hay familias que recorren hospitales sin respuesta, que se endeudan sin saber
+              a quién creerle, que luchan solas contra diagnósticos que pocos entienden.
+              Fundación Rare existe para que esa soledad termine aquí.{' '}
+              <span className="font-medium text-stone-700">Transparencia total. Verificación médica real. Comunidad que acompaña.</span>
             </motion.p>
 
             <motion.div
@@ -66,7 +72,7 @@ export default function Hero() {
               className="flex flex-col sm:flex-row gap-3 mb-10"
             >
               <Button variant="primary" size="lg" href="#campanas" icon={<ArrowRight className="w-5 h-5" />}>
-                Ver campañas activas
+                Ver historias activas
               </Button>
               <Button variant="secondary" size="lg" href="#como-funciona">
                 Cómo funciona
@@ -99,13 +105,13 @@ export default function Hero() {
           >
             <div className="relative mx-auto max-w-md lg:max-w-none">
               {/* Main image */}
-              <div className="animate-float relative rounded-card overflow-hidden shadow-[0_32px_80px_-16px_rgba(37,99,235,0.20)] aspect-[4/5] lg:aspect-[3/4]">
+              <div className="animate-float relative rounded-card overflow-hidden shadow-hero-img aspect-[4/5] lg:aspect-[3/4] texture-grain">
                 <img
-                  src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=800&q=85&auto=format"
-                  alt="Madre abrazando a su hijo"
+                  src="/hero-img.png"
+                  alt="Una madre camina cientos de kilómetros por la carretera para salvar a su hijo. Detrás de cada paso hay amor y una lucha invisible."
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-trust-900/30 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-stone-900/40 via-stone-900/10 to-transparent" />
               </div>
 
               {/* Floating card: donantes */}

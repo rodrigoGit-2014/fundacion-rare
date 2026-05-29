@@ -64,10 +64,10 @@ export default function TrustPillars() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <p className="font-accent font-semibold text-trust-500 uppercase tracking-widest text-sm mb-3">
-            Nuestros pilares
+          <p className="eyebrow text-trust-600 mb-3">
+            Por qué confiar en nosotros
           </p>
-          <h2 className="font-display font-bold text-stone-800 mb-4" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
+          <h2 className="heading-display text-stone-800 mb-4" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
             Por qué somos diferentes
           </h2>
           <p className="text-stone-500 text-lg max-w-xl mx-auto">

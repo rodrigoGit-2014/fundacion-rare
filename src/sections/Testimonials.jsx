@@ -57,11 +57,11 @@ export default function Testimonials() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <p className="font-accent font-semibold text-hope-500 uppercase tracking-widest text-sm mb-3">
-            Historias reales
+          <p className="eyebrow text-hope-500 mb-3">
+            Sus palabras, no las nuestras
           </p>
-          <h2 className="font-display font-bold text-stone-800 mb-4" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
-            Voces que importan
+          <h2 className="heading-display text-stone-800 mb-4" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
+            Quienes han caminado con nosotros
           </h2>
           <p className="text-stone-500 text-lg max-w-xl mx-auto">
             Las personas detrás de cada campaña y cada donación
@@ -95,7 +95,7 @@ export default function Testimonials() {
                 initial={{ filter: 'blur(4px)', opacity: 0 }}
                 animate={inView ? { filter: 'blur(0px)', opacity: 1 } : {}}
                 transition={{ duration: 0.8, delay: 0.3 }}
-                className="font-display italic text-stone-700 text-base leading-relaxed flex-1"
+                className="font-display italic text-stone-700 text-lg leading-relaxed flex-1"
                 style={{ fontStyle: 'italic' }}
               >
                 "{t.quote}"

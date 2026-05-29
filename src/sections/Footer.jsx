@@ -1,5 +1,44 @@
 import { Heart, Instagram, Linkedin, Youtube, Twitter } from 'lucide-react'
 
+function LogoMark() {
+  return (
+    <div className="flex items-center gap-3.5">
+      {/* Pill monogram — dark version */}
+      <div
+        className="flex-shrink-0 flex items-center justify-center"
+        style={{
+          background: '#E8621A',
+          borderRadius: 9999,
+          padding: '10px 20px',
+        }}
+      >
+        <span
+          className="font-display italic leading-none tracking-[-0.03em]"
+          style={{ fontSize: 28, color: '#ffffff' }}
+        >
+          fr
+        </span>
+      </div>
+
+      {/* Wordmark: dos líneas */}
+      <div className="flex flex-col leading-none gap-1">
+        <span
+          className="font-accent font-medium tracking-[0.10em] uppercase"
+          style={{ fontSize: 10, color: '#5EEAD4' }}
+        >
+          fundación
+        </span>
+        <span
+          className="font-display italic tracking-[-0.03em] leading-none text-white"
+          style={{ fontSize: 30 }}
+        >
+          rare
+        </span>
+      </div>
+    </div>
+  )
+}
+
 const links = {
   Plataforma: ['Cómo funciona', 'Campañas', 'Verificación médica', 'Transparencia'],
   Nosotros: ['Quiénes somos', 'Equipo', 'Blog', 'Prensa'],
@@ -22,13 +61,8 @@ export default function Footer() {
         <div className="py-14 grid md:grid-cols-2 lg:grid-cols-5 gap-10">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 bg-hope-500 rounded-lg flex items-center justify-center">
-                <Heart className="w-4 h-4 text-white fill-white" />
-              </div>
-              <span className="font-display font-semibold text-white text-lg">
-                fundación <span className="text-hope-400">rare</span>
-              </span>
+            <div className="mb-4">
+              <LogoMark />
             </div>
             <p className="font-display italic text-trust-300 text-sm leading-relaxed mb-6">
               "Porque cada vida rara es extraordinaria."
@@ -72,7 +106,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="py-6 border-t border-trust-800 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-trust-500 text-sm">
-            © 2024 Fundación Rare · Con amor desde Chile · Reconocida por el Ministerio de Salud
+            © 2025 Fundación Rare · Con amor desde Chile · Reconocida por el Ministerio de Salud
           </p>
           <div className="flex items-center gap-1.5 text-trust-500 text-sm">
             <span>Hecho con</span>

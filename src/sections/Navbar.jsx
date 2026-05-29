@@ -1,7 +1,50 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X, Heart } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import Button from '../components/ui/Button'
+
+function LogoMark({ dark = false }) {
+  const pillBg    = '#E8621A'
+  const labelColor = dark ? '#5EEAD4' : '#ADA897'
+  const textColor  = dark ? '#ffffff' : '#2C2820'
+
+  return (
+    <a href="#" className="flex items-center gap-3.5 group select-none">
+      {/* Pill monogram */}
+      <div
+        className="flex-shrink-0 flex items-center justify-center transition-transform duration-300 group-hover:scale-105"
+        style={{
+          background: pillBg,
+          borderRadius: 9999,
+          padding: '10px 20px',
+        }}
+      >
+        <span
+          className="font-display italic leading-none tracking-[-0.03em]"
+          style={{ fontSize: 28, color: '#ffffff' }}
+        >
+          fr
+        </span>
+      </div>
+
+      {/* Wordmark: dos líneas */}
+      <div className="flex flex-col leading-none gap-1">
+        <span
+          className="font-accent font-medium tracking-[0.10em] uppercase"
+          style={{ fontSize: 10, color: labelColor }}
+        >
+          fundación
+        </span>
+        <span
+          className="font-display italic tracking-[-0.03em] leading-none"
+          style={{ fontSize: 30, color: textColor }}
+        >
+          rare
+        </span>
+      </div>
+    </a>
+  )
+}
 
 const links = [
   { label: 'Cómo funciona', href: '#como-funciona' },
@@ -26,20 +69,13 @@ export default function Navbar() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'bg-white/90 backdrop-blur-md shadow-card' : 'bg-transparent'
+        scrolled ? 'bg-[#FAFAF7]/92 backdrop-blur-md shadow-card' : 'bg-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 md:h-20">
+        <div className="flex items-center justify-between h-20 md:h-24">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-2 group">
-            <div className="w-8 h-8 bg-hope-500 rounded-lg flex items-center justify-center transition-transform group-hover:scale-110">
-              <Heart className="w-4 h-4 text-white fill-white" />
-            </div>
-            <span className="font-display font-semibold text-stone-800 text-lg tracking-tight">
-              fundación <span className="text-hope-500">rare</span>
-            </span>
-          </a>
+          <LogoMark dark={false} />
 
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-8">
@@ -80,7 +116,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="md:hidden bg-white border-t border-stone-100 shadow-lg overflow-hidden"
+            className="md:hidden bg-[#FAFAF7] border-t border-stone-100 shadow-lg overflow-hidden"
           >
             <div className="px-6 py-4 flex flex-col gap-4">
               {links.map((link) => (

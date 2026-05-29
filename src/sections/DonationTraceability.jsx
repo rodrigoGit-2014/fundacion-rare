@@ -54,10 +54,10 @@ export default function DonationTraceability() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <p className="font-accent font-semibold text-hope-500 uppercase tracking-widest text-sm mb-3">
+          <p className="eyebrow text-hope-500 mb-3">
             Trazabilidad completa
           </p>
-          <h2 className="font-display font-bold text-stone-800 mb-4" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
+          <h2 className="heading-display text-stone-800 mb-4" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
             Tu donación, visible en todo momento
           </h2>
           <p className="text-stone-500 text-lg max-w-xl mx-auto">

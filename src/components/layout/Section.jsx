@@ -2,10 +2,10 @@ export default function Section({ id, background = 'white', className = '', chil
   const backgrounds = {
     white: 'bg-stone-50',
     warm: 'bg-warm-50',
-    cream: 'bg-[#FFF5F0]',
+    cream: 'bg-hope-50',
     blue: 'bg-trust-700 text-white',
     dark: 'bg-trust-900 text-white',
-    gradient: 'bg-gradient-to-br from-[#FFF5F0] via-trust-50 to-warm-50',
+    gradient: 'bg-gradient-to-br from-hope-50 via-stone-50 to-trust-50',
   }
 
   return (

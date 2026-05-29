@@ -70,14 +70,14 @@ export default function ImpactMetrics() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <p className="font-accent font-semibold text-hope-500 uppercase tracking-widest text-sm mb-3">
+          <p className="eyebrow text-hope-500 mb-3">
             Desde 2021
           </p>
-          <h2 className="font-display font-bold text-stone-800 mb-4" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
-            El impacto en números
+          <h2 className="heading-display text-stone-800 mb-4" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
+            Lo que hemos construido juntos
           </h2>
           <p className="text-stone-500 text-lg max-w-xl mx-auto">
-            Construyendo confianza con resultados reales y verificables
+            Cada número es una historia que tuvo un final diferente
           </p>
         </motion.div>
 
@@ -98,7 +98,7 @@ export default function ImpactMetrics() {
                 <div className={`w-12 h-12 ${m.iconBg} rounded-xl flex items-center justify-center mx-auto mb-4`}>
                   <Icon className={`w-6 h-6 ${m.color}`} />
                 </div>
-                <p className={`font-display font-bold ${m.color} mb-1`} style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
+                <p className={`font-display ${m.color} mb-1`} style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
                   <CounterNumber
                     end={m.value}
                     prefix={m.prefix || ''}

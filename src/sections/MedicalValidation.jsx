@@ -33,11 +33,11 @@ export default function MedicalValidation() {
           animate={inView ? { opacity: 1, x: 0 } : {}}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         >
-          <p className="font-accent font-semibold text-trust-500 uppercase tracking-widest text-sm mb-3">
+          <p className="eyebrow text-trust-600 mb-3">
             Protocolo de verificación
           </p>
-          <h2 className="font-display font-bold text-stone-800 mb-5" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
-            Confianza respaldada por ciencia
+          <h2 className="heading-display text-stone-800 mb-5" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}>
+            Sin verificación médica, no existe la campaña
           </h2>
           <p className="text-stone-500 text-lg leading-relaxed mb-8">
             No publicamos ninguna campaña sin validación médica independiente. Nuestro protocolo involucra
